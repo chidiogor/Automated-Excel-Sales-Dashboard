@@ -1,7 +1,7 @@
 
 # 📊 Automated Sales Performance Dashboard  
 
-An interactive Excel dashboard built for analyzing sales across **regions, products, and time**. The dashboard uses **PivotTables, charts, slicers, and KPIs** to provide quick business insights.  
+An interactive Excel dashboard built for analyzing sales across **regions, products, and time**. The dashboard utilizes **PivotTables, charts, slicers, and KPIs** to deliver rapid business insights.  
 
 ---
 
@@ -91,4 +91,4 @@ This dashboard provides a **holistic view of business performance** by combining
 ---
 
 ## 🤝 Contribution  
-Feel free to fork this repo, improve the visuals, or add new metrics. PRs are welcome!  
+You can fix this repo, improve the visuals, or add new metrics. PRs are welcome!  
